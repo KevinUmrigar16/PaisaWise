@@ -226,8 +226,8 @@ flowchart LR
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/KevinUmrigar16/PaisaWise.git
-   cd PaisaWise
+   git clone https://github.com/<your-username>/<your-repo-name>.git
+   cd <your-repo-name>
    ```
 
 2. **Open in Android Studio**
@@ -302,7 +302,9 @@ Included test suites under `app/src/test/java/com/example/`:
 
 ## 📄 License
 
-No license file is currently included in this repository. Add a `LICENSE` file (for example, MIT or Apache 2.0) to specify how others may use, modify, and distribute this project.
+Copyright © 2026 Kevin Umrigar. **All Rights Reserved — Personal Use Only.**
+
+Anyone may download and use the official **PaisaWise** app for free for personal, non-commercial use. You may **not** modify, rebrand, redistribute, sell, republish, or claim authorship of this app or its code without written permission. See [LICENSE](LICENSE) for full terms.
 
 ---
 
